@@ -1019,7 +1019,6 @@ a:hover > .media > video,
   .latest .work-card--tiny { width: 100%; max-width: none; }
   .work-card--medium .work-card__media,
   .latest .work-card--tiny .work-card__media { aspect-ratio: 330 / 247; }
-  .latest__cta { display: flex; justify-content: center; }
 
   .services { padding-left: 0; gap: 40px; }
   .service { min-height: 0; gap: 25px; padding-bottom: 45px; }
