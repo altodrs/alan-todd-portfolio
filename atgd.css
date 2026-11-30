@@ -73,6 +73,7 @@
 }
 
 /* ── 2. RESET & BASE ───────────────────────────────────────── */
+[hidden] { display: none !important; }
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 
 html {
