@@ -1604,6 +1604,10 @@ a:hover > .media > video,
 }
 .cm-shot:hover > img { transform: scale(1.03); }
 .cm-hero { aspect-ratio: 16 / 9; }
+.cm-trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--cm-gap); }
+.cm-duo { display: grid; grid-template-columns: 1fr 1fr; gap: var(--cm-gap); }
+@media (max-width: 809.98px) { .cm-trio, .cm-duo { grid-template-columns: 1fr; } }
+
 .cm-reel { width: 100%; max-width: 860px; margin-inline: auto; border-radius: var(--radius-m); overflow: hidden; background: var(--line); }
 .cm-reel video { display: block; width: 100%; aspect-ratio: 600 / 416; background: #000; }
 
