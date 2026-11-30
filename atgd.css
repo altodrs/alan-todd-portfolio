@@ -1222,6 +1222,9 @@ a:hover > .media > video,
   padding: 40px 0 19px;
   border-bottom: 1px solid rgba(255, 255, 255, .2);
 }
+.footer__logo { display: block; width: 34px; height: 34px; flex-shrink: 0; align-self: flex-start; transition: opacity var(--dur-fast) var(--ease); }
+.footer__logo img { display: block; width: 100%; height: 100%; }
+.footer__logo:hover { opacity: .8; }
 .footer__social {
   flex: 1;
   display: flex;
