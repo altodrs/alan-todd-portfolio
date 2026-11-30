@@ -434,6 +434,9 @@ a:hover > .media > video,
   padding: 21px var(--gutter);
 }
 .site-nav__name  { color: var(--surface); }
+.site-nav__logo { display: block; width: 34px; height: 34px; flex-shrink: 0; transition: opacity var(--dur-fast) var(--ease); }
+.site-nav__logo img { display: block; width: 100%; height: 100%; }
+.site-nav__logo:hover { opacity: .8; }
 .site-nav__email { text-transform: lowercase; }
 .site-nav__end {
   flex: 1;
