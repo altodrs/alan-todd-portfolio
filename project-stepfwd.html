@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stepfwd — Brand &amp; App Design — Alan Todd</title>
+  <meta name="description" content="Complete brand identity and hi-fidelity app design for Stepfwd — a motivational, vocational platform built for dance graduates at the Royal Conservatoire of Scotland." />
+  <link rel="icon" href="work/atgd_favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Inter:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="atgd.css?v=20261201a" />
+  <style>
+    :root {
+      --sfwd-dk:   #2B6340;
+      --sfwd-mid:  #4F7D5F;
+      --sfwd-sage: #C3D8C5;
+      --sfwd-lt:   #EAF2EC;
+      --sfwd-blk:  #232428;
+    }
+
+    /* ═══ HERO — exact PDF cover image ═══ */
+    .sfwd-hero {
+      width: 100%;
+      display: block;
+      border-top: 1px solid var(--line);
+    }
+    .sfwd-hero img {
+      width: 100%;
+      display: block;
+      max-height: 600px;
+      object-fit: cover;
+      object-position: left center;
+    }
+
+    /* ═══ Pillars ═══ */
+    .sfwd-pillars {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-top: 1px solid var(--line);
+    }
+    .sfwd-pillar {
+      padding: 48px 32px 44px;
+      border-right: 1px solid var(--line);
+    }
+    .sfwd-pillar:last-child { border-right: none; }
+    .sfwd-pillar__num {
+      width: 32px; height: 32px; border-radius: 50%;
+      background: var(--sfwd-dk); color: #fff;
+      font-family: var(--font); font-size: 12px; font-weight: 700;
+      display: flex; align-items: center; justify-content: center;
+      margin-bottom: 20px;
+    }
+    .sfwd-pillar__title {
+      font-family: var(--font); font-size: 18px; font-weight: 700;
+      color: var(--ink); margin-bottom: 10px; letter-spacing: -.01em;
+    }
+    .sfwd-pillar__body {
+      font-family: var(--font); font-size: var(--fs-small);
+      color: var(--muted); line-height: 1.6;
+    }
+
+    /* ═══ Stats row ═══ */
+    .sfwd-stats {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+    }
+    .sfwd-stat {
+      padding: 44px 32px; border-right: 1px solid var(--line);
+    }
+    .sfwd-stat:last-child { border-right: none; }
+    .sfwd-stat__num {
+      font-family: var(--font);
+      font-size: clamp(2.8rem, 5vw, 4.5rem);
+      font-weight: 800; color: var(--sfwd-dk);
+      letter-spacing: -.04em; line-height: 1; margin-bottom: 10px;
+    }
+    .sfwd-stat__label {
+      font-family: var(--font); font-size: 13px;
+      color: var(--muted); line-height: 1.5;
+    }
+
+    /* ═══ Colour palette ═══ */
+    .sfwd-palette {
+      display: grid; grid-template-columns: repeat(5, 1fr);
+      border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+    }
+    .sfwd-swatch {
+      padding: 32px 20px 28px; border-right: 1px solid var(--line);
+    }
+    .sfwd-swatch:last-child { border-right: none; }
+    .sfwd-swatch__block {
+      width: 100%; aspect-ratio: 1; border-radius: 6px; margin-bottom: 16px;
+    }
+    .sfwd-swatch__name {
+      font-family: var(--font); font-size: 11px; font-weight: 700;
+      letter-spacing: .05em; text-transform: uppercase;
+      color: var(--ink); margin-bottom: 4px;
+    }
+    .sfwd-swatch__hex {
+      font-family: var(--font); font-size: 11px; color: var(--muted); letter-spacing: .03em;
+    }
+
+    /* ═══ Brand panel (mark + strapline) ═══ */
+    .sfwd-brand {
+      background: var(--sfwd-dk);
+      padding: 90px var(--gutter) 100px;
+      display: grid; grid-template-columns: 180px 1fr;
+      gap: 80px; align-items: center;
+    }
+    .sfwd-brand__mark img { width: 100%; display: block; }
+    .sfwd-brand__copy h3 {
+      font-family: var(--font); font-size: clamp(1.6rem, 3vw, 2.6rem);
+      font-weight: 700; color: #fff; letter-spacing: -.03em;
+      line-height: 1.1; margin-bottom: 20px; text-wrap: balance;
+    }
+    .sfwd-brand__copy p {
+      font-family: var(--font); font-size: var(--fs-body);
+      color: rgba(255,255,255,.6); line-height: var(--lh-body); text-wrap: pretty;
+    }
+
+    /* ═══ App screens — sage background, PDF style ═══ */
+    .sfwd-screens {
+      background: var(--sfwd-lt);
+      padding: 72px var(--gutter);
+      border-top: 1px solid var(--sfwd-sage);
+      border-bottom: 1px solid var(--sfwd-sage);
+    }
+    .sfwd-screens__group {
+      margin-bottom: 64px;
+    }
+    .sfwd-screens__group:last-child { margin-bottom: 0; }
+    .sfwd-screens__heading {
+      font-family: var(--font); font-size: 22px; font-weight: 700;
+      color: var(--sfwd-dk); letter-spacing: -.02em; margin-bottom: 6px;
+    }
+    .sfwd-screens__sub {
+      font-family: var(--font); font-size: 14px; color: var(--sfwd-mid);
+      margin-bottom: 32px;
+    }
+    .sfwd-screens__row {
+      display: flex; gap: 20px; flex-wrap: wrap;
+    }
+    .sfwd-screen-card {
+      display: flex; flex-direction: column; align-items: center; gap: 12px;
+      flex: 0 0 auto;
+    }
+    .sfwd-screen-card img {
+      display: block;
+      width: 190px;
+      height: auto;
+      border-radius: 16px;
+      box-shadow: 0 4px 24px rgba(35,36,40,.12), 0 1px 4px rgba(35,36,40,.08);
+    }
+    .sfwd-screen-card__label {
+      font-family: var(--font); font-size: 11px; font-weight: 500;
+      letter-spacing: .05em; text-transform: uppercase;
+      color: var(--sfwd-mid); text-align: center;
+    }
+
+    /* ═══ Screen map (full width) ═══ */
+    .sfwd-map {
+      border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+    }
+    .sfwd-map img { width: 100%; display: block; }
+
+    /* ═══ Design principles grid ═══ */
+    .sfwd-principles {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      border-top: 1px solid var(--line);
+    }
+    .sfwd-principle {
+      padding: 40px 28px 36px;
+      border-right: 1px solid var(--line); border-bottom: 1px solid var(--line);
+    }
+    .sfwd-principle:nth-child(3n) { border-right: none; }
+    .sfwd-principle__num {
+      width: 28px; height: 28px; border-radius: 50%;
+      background: var(--sfwd-dk); color: #fff;
+      font-family: var(--font); font-size: 11px; font-weight: 700;
+      display: flex; align-items: center; justify-content: center;
+      margin-bottom: 16px;
+    }
+    .sfwd-principle__title {
+      font-family: var(--font); font-size: 15px; font-weight: 700;
+      color: var(--ink); margin-bottom: 8px; letter-spacing: -.01em;
+    }
+    .sfwd-principle__body {
+      font-family: var(--font); font-size: 13px;
+      color: var(--muted); line-height: 1.6;
+    }
+
+    /* ═══ Road to launch ═══ */
+    .sfwd-road {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      border-top: 1px solid var(--line);
+    }
+    .sfwd-road__col {
+      padding: 40px 28px; border-right: 1px solid var(--line);
+    }
+    .sfwd-road__col:last-child { border-right: none; }
+    .sfwd-road__stage {
+      font-family: var(--font); font-size: 11px; font-weight: 700;
+      letter-spacing: .08em; text-transform: uppercase;
+      color: var(--sfwd-dk); margin-bottom: 20px;
+    }
+    .sfwd-road__list { list-style: none; padding: 0; margin: 0; }
+    .sfwd-road__list li {
+      font-family: var(--font); font-size: 13px; color: var(--muted);
+      line-height: 1.5; padding: 10px 0; border-bottom: 1px solid var(--line);
+    }
+    .sfwd-road__list li:last-child { border-bottom: none; }
+
+    /* ═══ Responsive ═══ */
+    @media (max-width: 900px) {
+      .sfwd-pillars  { grid-template-columns: 1fr; }
+      .sfwd-pillar   { border-right: none; border-bottom: 1px solid var(--line); }
+      .sfwd-palette  { grid-template-columns: 1fr 1fr; }
+      .sfwd-swatch   { border-bottom: 1px solid var(--line); }
+      .sfwd-brand    { grid-template-columns: 1fr; gap: 32px; padding: 60px var(--gutter); }
+      .sfwd-screens  { padding: 48px var(--gutter); }
+      .sfwd-screen-card img { width: 140px; }
+      .sfwd-principles { grid-template-columns: 1fr 1fr; }
+      .sfwd-principle:nth-child(3n) { border-right: 1px solid var(--line); }
+      .sfwd-principle:nth-child(2n) { border-right: none; }
+      .sfwd-stats    { grid-template-columns: 1fr; }
+      .sfwd-stat     { border-right: none; border-bottom: 1px solid var(--line); }
+      .sfwd-road     { grid-template-columns: 1fr; }
+      .sfwd-road__col { border-right: none; border-bottom: 1px solid var(--line); }
+    }
+
+    @media (max-width: 600px) {
+      .sfwd-palette { grid-template-columns: 1fr; }
+      .sfwd-principles { grid-template-columns: 1fr; }
+      .sfwd-principle { border-right: none; }
+      .sfwd-screen-card img { width: 120px; }
+    }
+  </style>
+</head>
+<body class="page-project">
+
+<!-- ══ TOP BAR ══ -->
+<header class="site-nav site-nav--light">
+  <div class="site-nav__id">
+    <a class="site-nav__logo" href="index.html" aria-label="Alan Todd — home"><img src="work/atgd_logo.png" alt="ATGD — Alan Todd" width="240" height="240" /></a>
+    <a class="t-nav site-nav__email link-line" href="mailto:altodrs@icloud.com">altodrs@icloud.com</a>
+  </div>
+  <div class="site-nav__end">
+    <button class="burger" type="button" data-menu-toggle aria-controls="menu" aria-expanded="false" aria-label="Open menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- ══ MENU OVERLAY ══ -->
+<nav class="menu" id="menu" aria-label="Main">
+  <div class="menu__head">
+    <h2 class="menu__title t-display" style="--d:2">Online<br />Portfolio</h2>
+  </div>
+  <div class="menu__side">
+    <ul class="menu__links">
+      <li style="--d:1"><a class="menu__link" href="about.html"><span class="roll" data-roll>About me</span></a></li>
+      <li style="--d:2"><a class="menu__link" href="index.html#work"><span class="roll" data-roll>Portfolio</span></a></li>
+      <li style="--d:3"><a class="menu__link" href="index.html#services"><span class="roll" data-roll>Services</span></a></li>
+      <li style="--d:4"><a class="menu__link" href="index.html#contact"><span class="roll" data-roll>Contact</span></a></li>
+    </ul>
+    <a class="btn-corners btn-corners--light" style="--d:5" href="mailto:altodrs@icloud.com"><span class="roll" data-roll>Get in touch</span></a>
+  </div>
+</nav>
+
+<main id="main">
+  <section class="section cm" aria-labelledby="project-title">
+    <div class="cm-container">
+
+      <div class="head-line">
+        <span class="head-line__num">05</span>
+        <span class="head-line__rule"></span>
+        <span class="head-line__name">/portfolio</span>
+      </div>
+
+      <header class="cm-head">
+        <h1 class="cm-title" id="project-title" data-split aria-label="Stepfwd — Brand and App Design">Stepfwd —<br />Brand &amp; App Design</h1>
+        <dl class="cm-meta reveal">
+          <div><dt>Project</dt><dd>Stepfwd</dd></div>
+          <div><dt>Sector</dt><dd>EdTech · Performing Arts</dd></div>
+          <div><dt>Role</dt><dd>Brand identity · UX&nbsp;&amp;&nbsp;UI design</dd></div>
+          <div><dt>Deliverables</dt><dd>Logo &amp; mark · Brand guidelines<br />31-screen hi-fi app · Prototype</dd></div>
+        </dl>
+      </header>
+
+      <div class="cm-flow">
+
+        <!-- 1 · Hero — exact PDF page 1 as image, unmodified -->
+        <figure class="cm-shot cm-hero reveal" style="padding:0; overflow:hidden; margin:0;">
+          <div class="sfwd-hero">
+            <img src="work/stepfwd/hero-cover.png" alt="Stepfwd — Your next step, mapped." />
+          </div>
+        </figure>
+
+        <!-- 2 · Mission -->
+        <div class="cm-text cm-read">
+          <h2 class="pr__title" data-split>Life after dance training has many moving parts: auditions, short contracts, money and&nbsp;confidence.</h2>
+          <p class="cm-text__label reveal">The brief</p>
+          <p class="t-body reveal">Stepfwd is a motivational, vocational app for dance students and graduates of the Royal Conservatoire of Scotland. The brief was open and complete: create everything from scratch. Brand identity, visual language, app UX, and a full hi-fidelity prototype that could be presented to educators and tested with real students. The name was already chosen — everything else was to be&nbsp;designed.</p>
+        </div>
+
+        <!-- 3 · Three pillars -->
+        <div class="sfwd-pillars reveal">
+          <div class="sfwd-pillar">
+            <div class="sfwd-pillar__num">01</div>
+            <div class="sfwd-pillar__title">Motivational</div>
+            <div class="sfwd-pillar__body">Encouragement without pressure. One small next step for each goal — no streaks, no scores.</div>
+          </div>
+          <div class="sfwd-pillar">
+            <div class="sfwd-pillar__num">02</div>
+            <div class="sfwd-pillar__title">Vocational</div>
+            <div class="sfwd-pillar__body">The practical side of a dance career: auditions, self-tapes, paid work and mentors — all in one place.</div>
+          </div>
+          <div class="sfwd-pillar">
+            <div class="sfwd-pillar__num">03</div>
+            <div class="sfwd-pillar__title">Supportive</div>
+            <div class="sfwd-pillar__body">Wellbeing tools, a cohort space, and help that is never more than a few taps away.</div>
+          </div>
+        </div>
+
+        <!-- 4 · Stats -->
+        <div class="sfwd-stats reveal">
+          <div class="sfwd-stat">
+            <div class="sfwd-stat__num">31</div>
+            <div class="sfwd-stat__label">Hi-fi screens, fully annotated across every flow</div>
+          </div>
+          <div class="sfwd-stat">
+            <div class="sfwd-stat__num">05</div>
+            <div class="sfwd-stat__label">Main app tabs — from auditions to community</div>
+          </div>
+          <div class="sfwd-stat">
+            <div class="sfwd-stat__num">01</div>
+            <div class="sfwd-stat__label">Complete brand system built from the ground&nbsp;up</div>
+          </div>
+        </div>
+
+        <!-- 5 · Brand strategy -->
+        <div class="cm-text cm-read reveal">
+          <p class="cm-text__label">Brand strategy</p>
+          <p class="t-body">Dance graduates face an industry with no clear on-ramp. Auditions are scattered, mentorship is informal, and mental health support rarely features in professional development tools. The brand needed to feel credible without being corporate — warm without being soft.</p>
+          <p class="t-body">A green-led palette draws on the stage, the studio, and the idea of growth. The typeface is Inter Tight: strong in headlines, clear at small sizes, and right for a product that communicates in short, honest sentences. Tone of voice is calm, kind, optional, plain and honest — like a good mentor, not a&nbsp;scoreboard.</p>
+        </div>
+
+        <!-- 6 · Colour palette -->
+        <div class="sfwd-palette reveal">
+          <div class="sfwd-swatch">
+            <div class="sfwd-swatch__block" style="background:#2B6340;"></div>
+            <div class="sfwd-swatch__name">Stage Green</div>
+            <div class="sfwd-swatch__hex">#2B6340</div>
+          </div>
+          <div class="sfwd-swatch">
+            <div class="sfwd-swatch__block" style="background:#4F7D5F;"></div>
+            <div class="sfwd-swatch__name">Studio Green</div>
+            <div class="sfwd-swatch__hex">#4F7D5F</div>
+          </div>
+          <div class="sfwd-swatch">
+            <div class="sfwd-swatch__block" style="background:#C3D8C5; border:1px solid #dde8de;"></div>
+            <div class="sfwd-swatch__name">Soft Sage</div>
+            <div class="sfwd-swatch__hex">#C3D8C5</div>
+          </div>
+          <div class="sfwd-swatch">
+            <div class="sfwd-swatch__block" style="background:#232428;"></div>
+            <div class="sfwd-swatch__name">Rich Black</div>
+            <div class="sfwd-swatch__hex">#232428</div>
+          </div>
+          <div class="sfwd-swatch">
+            <div class="sfwd-swatch__block" style="background:#FFFFFF; border:1px solid #E0E0E0;"></div>
+            <div class="sfwd-swatch__name">White</div>
+            <div class="sfwd-swatch__hex">#FFFFFF</div>
+          </div>
+        </div>
+
+        <!-- 7 · Brand panel — mark + rationale -->
+        <div class="sfwd-brand reveal">
+          <div class="sfwd-brand__mark">
+            <img src="work/stepfwd/mark-wht.png" alt="Stepfwd brand mark" />
+          </div>
+          <div class="sfwd-brand__copy">
+            <h3>A mark about movement and&nbsp;direction.</h3>
+            <p>One flowing line draws the S. The two bars make the F. Both bars point right, every shape leans the same way — the mark never looks still. Simple enough to work at app-icon size; distinctive enough to stitch on a&nbsp;t-shirt.</p>
+          </div>
+        </div>
+
+        <!-- 8 · App UX intro -->
+        <div class="cm-text cm-read reveal">
+          <p class="cm-text__label">App design</p>
+          <p class="t-body">The app is built around 31 screens grouped into an onboarding flow, five main tabs (Home, Auditions, Gigs, Mentors, Community) and two areas reachable from the top of any screen — Wellbeing and Profile. Every primary action is reachable within two taps. Pop-up panels handle quick jobs so you never lose your&nbsp;place.</p>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- 9 · App screens — sage panel, PDF-style layout, full page width -->
+    <div class="sfwd-screens reveal">
+
+      <div class="sfwd-screens__group">
+        <div class="sfwd-screens__heading">The main tabs</div>
+        <div class="sfwd-screens__sub">Five sections at the bottom of every screen.</div>
+        <div class="sfwd-screens__row">
+          <div class="sfwd-screen-card">
+            <img src="work/stepfwd/screen-home.jpg" alt="Home" loading="lazy" />
+            <span class="sfwd-screen-card__label">Home</span>
+          </div>
+          <div class="sfwd-screen-card">
+            <img src="work/stepfwd/screen-auditions.jpg" alt="Auditions" loading="lazy" />
+            <span class="sfwd-screen-card__label">Auditions</span>
+          </div>
+          <div class="sfwd-screen-card">
+            <img src="work/stepfwd/screen-gigs.jpg" alt="Gigs" loading="lazy" />
+            <span class="sfwd-screen-card__label">Gigs</span>
+          </div>
+          <div class="sfwd-screen-card">
+            <img src="work/stepfwd/screen-mentors.jpg" alt="Mentors" loading="lazy" />
+            <span class="sfwd-screen-card__label">Mentors</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="sfwd-screens__group">
+        <div class="sfwd-screens__heading">Wellbeing and progress</div>
+        <div class="sfwd-screens__sub">Reachable from the top of any main tab.</div>
+        <div class="sfwd-screens__row">
+          <div class="sfwd-screen-card">
+            <img src="work/stepfwd/screen-checkin.jpg" alt="Check-in" loading="lazy" />
+            <span class="sfwd-screen-card__label">Check-in</span>
+          </div>
+          <div class="sfwd-screen-card">
+            <img src="work/stepfwd/screen-beyond.jpg" alt="Beyond technique" loading="lazy" />
+            <span class="sfwd-screen-card__label">Beyond technique</span>
+          </div>
+          <div class="sfwd-screen-card">
+            <img src="work/stepfwd/screen-next.jpg" alt="My next step" loading="lazy" />
+            <span class="sfwd-screen-card__label">My next step</span>
+          </div>
+          <div class="sfwd-screen-card">
+            <img src="work/stepfwd/screen-mentor.jpg" alt="Mentor profile" loading="lazy" />
+            <span class="sfwd-screen-card__label">Mentor profile</span>
+          </div>
+          <div class="sfwd-screen-card">
+            <img src="work/stepfwd/screen-notifications.jpg" alt="Notifications" loading="lazy" />
+            <span class="sfwd-screen-card__label">Notifications</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="cm-container">
+      <div class="cm-flow">
+
+        <!-- 10 · Screen map -->
+        <div class="sfwd-map reveal">
+          <img src="work/stepfwd/process-app-map.jpg" alt="Stepfwd — full app screen map, all 31 screens" loading="lazy" />
+        </div>
+
+        <!-- 11 · Six design principles -->
+        <div class="cm-text cm-read reveal">
+          <p class="cm-text__label">Design principles</p>
+          <p class="t-body">Every decision in the app was tested against six principles drawn from the brief. No feature made it in unless it could answer for itself against&nbsp;them.</p>
+        </div>
+
+        <div class="sfwd-principles reveal">
+          <div class="sfwd-principle">
+            <div class="sfwd-principle__num">01</div>
+            <div class="sfwd-principle__title">One next step</div>
+            <div class="sfwd-principle__body">One clear main action at a time. Home points to the most useful thing right now.</div>
+          </div>
+          <div class="sfwd-principle">
+            <div class="sfwd-principle__num">02</div>
+            <div class="sfwd-principle__title">Calm, not competitive</div>
+            <div class="sfwd-principle__body">No streaks, no scores, no red warnings. A declined audition is faded, not flagged.</div>
+          </div>
+          <div class="sfwd-principle">
+            <div class="sfwd-principle__num">03</div>
+            <div class="sfwd-principle__title">Optional by default</div>
+            <div class="sfwd-principle__body">Check-ins, needs tags and wellbeing notes can all be skipped — no pressure, ever.</div>
+          </div>
+          <div class="sfwd-principle">
+            <div class="sfwd-principle__num">04</div>
+            <div class="sfwd-principle__title">Private by design</div>
+            <div class="sfwd-principle__body">Needs tags are shared only with matched mentors, never the wider cohort.</div>
+          </div>
+          <div class="sfwd-principle">
+            <div class="sfwd-principle__num">05</div>
+            <div class="sfwd-principle__title">Help is close</div>
+            <div class="sfwd-principle__body">Wellbeing sits at the top of every main tab. Get support lists real helplines.</div>
+          </div>
+          <div class="sfwd-principle">
+            <div class="sfwd-principle__num">06</div>
+            <div class="sfwd-principle__title">Plain words</div>
+            <div class="sfwd-principle__body">Short sentences in sentence case, in the way a dancer would say them.</div>
+          </div>
+        </div>
+
+        <!-- 12 · Road to launch -->
+        <div class="cm-text cm-read reveal">
+          <p class="cm-text__label">Road to launch</p>
+          <p class="t-body">The prototype is a fully clickable presentation of every screen, with example data, real micro-interactions, and simulated flows. Nothing is saved or sent — it is a design artefact, ready for the next&nbsp;stage.</p>
+        </div>
+
+        <div class="sfwd-road reveal">
+          <div class="sfwd-road__col">
+            <div class="sfwd-road__stage">1. Now — clickable prototype</div>
+            <ul class="sfwd-road__list">
+              <li>All 31 screens work with example data</li>
+              <li>Fully annotated with flows and rationale</li>
+              <li>Sign-in, camera and scheduling simulated</li>
+              <li>Nothing is saved or sent</li>
+            </ul>
+          </div>
+          <div class="sfwd-road__col">
+            <div class="sfwd-road__stage">2. Next — test and approve</div>
+            <ul class="sfwd-road__list">
+              <li>Test with five RCS dance students</li>
+              <li>RCS wellbeing team sign-off</li>
+              <li>UK GDPR review for sensitive health data</li>
+              <li>Recruit and confirm real mentors</li>
+            </ul>
+          </div>
+          <div class="sfwd-road__col">
+            <div class="sfwd-road__stage">3. Then — build</div>
+            <ul class="sfwd-road__list">
+              <li>Real RCS sign-in integration</li>
+              <li>Safe storage of entries and self-tapes</li>
+              <li>Deadline reminders and scheduling</li>
+              <li>Cohort feed and community links</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 13 · CTA -->
+        <div class="cm-cta reveal">
+          <p class="t-body">Let's talk about your next<br />amazing project</p>
+          <a class="btn-corners" href="mailto:altodrs@icloud.com"><span class="roll" data-roll>Get in touch</span></a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ MORE PROJECTS ══ -->
+  <section class="section section--surface more" aria-labelledby="more-title">
+    <div class="head-line">
+      <span class="head-line__num">02</span>
+      <span class="head-line__rule"></span>
+      <span class="head-line__name">/see more</span>
+    </div>
+    <div class="title-row more__header">
+      <span class="dots reveal" aria-hidden="true"><i></i><i></i></span>
+      <h2 class="principles__title" id="more-title" data-split>more projects</h2>
+    </div>
+    <div class="more__list">
+      <a class="work-card work-card--tiny reveal" href="project-01.html">
+        <div class="work-card__media"><img src="work/tsf-web/station-billboard.jpg" alt="Ardbeg × Scottish Farmer billboard" loading="lazy" width="1800" height="1260" /></div>
+        <div class="work-card__details">
+          <h4 class="t-nav">Ardbeg × Scottish Farmer</h4>
+          <p class="t-small">TSF / 2024</p>
+        </div>
+      </a>
+      <a class="work-card work-card--tiny reveal" href="project-02.html" style="--delay:.1s">
+        <div class="work-card__media"><img src="work/featured/herald-25for25.jpg" alt="The Herald — 25 for £25" loading="lazy" width="1800" height="1260" /></div>
+        <div class="work-card__details">
+          <h4 class="t-nav">25 for £25</h4>
+          <p class="t-small">Herald / 2025</p>
+        </div>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ══ FOOTER ══ -->
+<footer class="footer" id="contact">
+  <div class="footer__contacts">
+    <div class="footer__top">
+      <a class="footer__logo" href="index.html#hero" aria-label="Alan Todd — back to top"><img src="work/atgd_logo.png" alt="ATGD" width="240" height="240" loading="lazy" /></a>
+      <nav class="footer__social" aria-label="Social" hidden>
+        <a class="t-nav" href="#">Instagram</a>
+        <a class="t-nav" href="#">LinkedIn</a>
+        <a class="t-nav" href="#">Behance</a>
+        <a class="t-nav" href="#">Dribbble</a>
+      </nav>
+    </div>
+    <div class="footer__cta">
+      <div class="footer__cta-text reveal">
+        <p class="t-small footer__status"><i class="footer__live" aria-hidden="true"></i>I'm available for new projects</p>
+        <h3 class="pr__title">Let's work<br />together</h3>
+      </div>
+      <a class="btn-corners btn-corners--light reveal" style="--delay:.1s" href="mailto:altodrs@icloud.com"><span class="roll" data-roll>Get in touch</span></a>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <p class="footer__giant" aria-hidden="true">Get in touch</p>
+    <div class="footer__strip"><img src="work/stepfwd/cover.jpg" alt="" loading="lazy" /></div>
+    <div class="footer__legal">
+      <p class="t-small">© 2026 Alan Todd Design — All rights reserved</p>
+      <p class="t-small">Ayrshire, Scotland</p>
+    </div>
+  </div>
+</footer>
+
+<script src="atgd.js?v=20261120a" defer></script>
+</body>
+</html>
