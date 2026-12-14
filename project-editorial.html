@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Editorial &amp; Advertising — Alan Todd</title>
+  <meta name="description" content="Editorial design, print advertising, subscription campaigns and digital display work for Newsquest Scotland titles including The Herald, The National, Scottish Walks and Glasgow Times." />
+  <link rel="icon" href="work/atgd_favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Inter:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="atgd.css?v=20261201a" />
+  <style>
+    /* ═══ Piece grid ═══ */
+    .ed-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2px;
+      background: var(--line);
+      border-top: 1px solid var(--line);
+    }
+    .ed-piece {
+      background: var(--white);
+      display: flex;
+      flex-direction: column;
+    }
+    .ed-piece__img {
+      width: 100%;
+      aspect-ratio: 4/3;
+      overflow: hidden;
+      background: var(--surface);
+    }
+    .ed-piece__img img {
+      width: 100%; height: 100%;
+      object-fit: cover; object-position: top;
+      display: block;
+      transition: transform .4s ease;
+    }
+    .ed-piece:hover .ed-piece__img img { transform: scale(1.03); }
+    .ed-piece__info {
+      padding: 20px 22px 24px;
+      border-top: 1px solid var(--line);
+      flex: 1;
+    }
+    .ed-piece__pub {
+      font-family: var(--font); font-size: 10px; font-weight: 700;
+      letter-spacing: .08em; text-transform: uppercase;
+      color: var(--muted); margin-bottom: 6px;
+    }
+    .ed-piece__title {
+      font-family: var(--font); font-size: 15px; font-weight: 700;
+      color: var(--ink); line-height: 1.3; margin-bottom: 6px;
+      letter-spacing: -.01em;
+    }
+    .ed-piece__desc {
+      font-family: var(--font); font-size: 12px;
+      color: var(--muted); line-height: 1.55;
+    }
+
+    /* ═══ Subscription email row — 4 across ═══ */
+    .ed-subs {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 2px;
+      background: var(--line);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .ed-sub {
+      background: var(--white);
+      display: flex; flex-direction: column;
+    }
+    .ed-sub__img {
+      width: 100%; aspect-ratio: 1;
+      overflow: hidden; background: #111;
+    }
+    .ed-sub__img img {
+      width: 100%; height: 100%;
+      object-fit: cover; display: block;
+      transition: transform .4s ease;
+    }
+    .ed-sub:hover .ed-sub__img img { transform: scale(1.03); }
+    .ed-sub__info {
+      padding: 16px 18px 20px;
+      border-top: 1px solid var(--line);
+    }
+    .ed-sub__pub {
+      font-family: var(--font); font-size: 10px; font-weight: 700;
+      letter-spacing: .08em; text-transform: uppercase;
+      color: var(--muted); margin-bottom: 4px;
+    }
+    .ed-sub__title {
+      font-family: var(--font); font-size: 13px; font-weight: 700;
+      color: var(--ink); letter-spacing: -.01em;
+    }
+
+    /* ═══ Stat row ═══ */
+    .ed-stats {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+    }
+    .ed-stat {
+      padding: 40px 32px; border-right: 1px solid var(--line);
+    }
+    .ed-stat:last-child { border-right: none; }
+    .ed-stat__num {
+      font-family: var(--font);
+      font-size: clamp(2.4rem, 4vw, 4rem);
+      font-weight: 800; color: var(--ink);
+      letter-spacing: -.04em; line-height: 1; margin-bottom: 8px;
+    }
+    .ed-stat__label {
+      font-family: var(--font); font-size: 13px;
+      color: var(--muted); line-height: 1.5;
+    }
+
+    @media (max-width: 900px) {
+      .ed-grid { grid-template-columns: 1fr 1fr; }
+      .ed-subs  { grid-template-columns: 1fr 1fr; }
+      .ed-stats { grid-template-columns: 1fr; }
+      .ed-stat  { border-right: none; border-bottom: 1px solid var(--line); }
+    }
+    @media (max-width: 600px) {
+      .ed-grid { grid-template-columns: 1fr; }
+      .ed-subs { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+</head>
+<body class="page-project">
+
+<!-- ══ TOP BAR ══ -->
+<header class="site-nav site-nav--light">
+  <div class="site-nav__id">
+    <a class="site-nav__logo" href="index.html" aria-label="Alan Todd — home"><img src="work/atgd_logo.png" alt="ATGD — Alan Todd" width="240" height="240" /></a>
+    <a class="t-nav site-nav__email link-line" href="mailto:altodrs@icloud.com">altodrs@icloud.com</a>
+  </div>
+  <div class="site-nav__end">
+    <button class="burger" type="button" data-menu-toggle aria-controls="menu" aria-expanded="false" aria-label="Open menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- ══ MENU OVERLAY ══ -->
+<nav class="menu" id="menu" aria-label="Main">
+  <div class="menu__head">
+    <h2 class="menu__title t-display" style="--d:2">Online<br />Portfolio</h2>
+  </div>
+  <div class="menu__side">
+    <ul class="menu__links">
+      <li style="--d:1"><a class="menu__link" href="about.html"><span class="roll" data-roll>About me</span></a></li>
+      <li style="--d:2"><a class="menu__link" href="index.html#work"><span class="roll" data-roll>Portfolio</span></a></li>
+      <li style="--d:3"><a class="menu__link" href="index.html#services"><span class="roll" data-roll>Services</span></a></li>
+      <li style="--d:4"><a class="menu__link" href="index.html#contact"><span class="roll" data-roll>Contact</span></a></li>
+    </ul>
+    <a class="btn-corners btn-corners--light" style="--d:5" href="mailto:altodrs@icloud.com"><span class="roll" data-roll>Get in touch</span></a>
+  </div>
+</nav>
+
+<main id="main">
+  <section class="section cm" aria-labelledby="project-title">
+    <div class="cm-container">
+
+      <div class="head-line">
+        <span class="head-line__num">06</span>
+        <span class="head-line__rule"></span>
+        <span class="head-line__name">/portfolio</span>
+      </div>
+
+      <header class="cm-head">
+        <h1 class="cm-title" id="project-title" data-split aria-label="Editorial and Advertising">Editorial &amp;<br />Advertising</h1>
+        <dl class="cm-meta reveal">
+          <div><dt>Client</dt><dd>Newsquest Scotland</dd></div>
+          <div><dt>Publications</dt><dd>The Herald · The National<br />Scottish Walks · Glasgow Times<br />The Scottish Farmer</dd></div>
+          <div><dt>Formats</dt><dd>Print · OOH · Digital display<br />Subscription campaigns · Email</dd></div>
+          <div><dt>Role</dt><dd>Design &amp; art direction</dd></div>
+        </dl>
+      </header>
+
+      <div class="cm-flow">
+
+        <!-- Intro -->
+        <div class="cm-text cm-read">
+          <h2 class="pr__title" data-split>Twenty-one years of editorial design across Scotland's biggest newspaper titles.</h2>
+          <p class="cm-text__label reveal">The work</p>
+          <p class="t-body reveal">From full-page broadsheet wraps to digital display campaigns, subscription drives and OOH advertising, this work spans the full range of Newsquest Scotland's portfolio. Each piece had to work at scale — landing in print, on screens and on the street — often produced to tight deadlines against live editorial schedules.</p>
+        </div>
+
+        <!-- Stats -->
+        <div class="ed-stats reveal">
+          <div class="ed-stat">
+            <div class="ed-stat__num">21+</div>
+            <div class="ed-stat__label">Years working across Newsquest Scotland publications</div>
+          </div>
+          <div class="ed-stat">
+            <div class="ed-stat__num">5</div>
+            <div class="ed-stat__label">Titles — Herald, National, Farmer, Walks, Glasgow Times</div>
+          </div>
+          <div class="ed-stat">
+            <div class="ed-stat__num">OOH</div>
+            <div class="ed-stat__label">Print, digital, subway and station advertising campaigns</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Print and campaign pieces grid -->
+    <div class="ed-grid reveal">
+
+      <div class="ed-piece">
+        <div class="ed-piece__img">
+          <img src="work/Print and ads/ben-nevis-wrap.png" alt="Ben Nevis — I Conquered Ben Nevis Herald wrap" loading="lazy" />
+        </div>
+        <div class="ed-piece__info">
+          <div class="ed-piece__pub">The Herald · Print · In association with Vaude</div>
+          <div class="ed-piece__title">I Conquered Ben Nevis</div>
+          <div class="ed-piece__desc">Broadsheet front-page wrap produced in association with outdoor brand Vaude. Full bleed photography, oversize display typography and sponsor integration across a souvenir collector's edition.</div>
+        </div>
+      </div>
+
+      <div class="ed-piece">
+        <div class="ed-piece__img">
+          <img src="work/Print and ads/glasgow-subway-wrap.png" alt="The Glasgow Wrap — subway takeover poster" loading="lazy" />
+        </div>
+        <div class="ed-piece__info">
+          <div class="ed-piece__pub">Glasgow Times · OOH · Subway takeover</div>
+          <div class="ed-piece__title">The Glasgow Wrap</div>
+          <div class="ed-piece__desc">Subway station takeover poster promoting The Glasgow Wrap newsletter. Bold typographic treatment on a distinctive pink — designed to hold its own at platform scale in busy commuter spaces.</div>
+        </div>
+      </div>
+
+      <div class="ed-piece">
+        <div class="ed-piece__img">
+          <img src="work/Print and ads/ardbeg-farmer-fp.png" alt="Ardbeg — The Scottish Farmer full page ad" loading="lazy" />
+        </div>
+        <div class="ed-piece__info">
+          <div class="ed-piece__pub">The Scottish Farmer · Print · Full page</div>
+          <div class="ed-piece__title">Ardbeg Whisky</div>
+          <div class="ed-piece__desc">Full-page print advertisement for Ardbeg Whisky placed in The Scottish Farmer. Atmospheric product photography paired with editorial-style typesetting calibrated to the broadsheet format.</div>
+        </div>
+      </div>
+
+      <div class="ed-piece">
+        <div class="ed-piece__img">
+          <img src="work/Print and ads/nutmeg-wrap.png" alt="Nutmeg — Herald broadsheet back-page wrap" loading="lazy" />
+        </div>
+        <div class="ed-piece__info">
+          <div class="ed-piece__pub">The Herald · Print · Back-page wrap</div>
+          <div class="ed-piece__title">Nutmeg — Back Page Wrap</div>
+          <div class="ed-piece__desc">Broadsheet back-page advertising wrap for Nutmeg clothing. Clean brand-led layout bridging the magazine aesthetic with the broadsheet format, retaining brand warmth at tabloid and broadsheet scale.</div>
+        </div>
+      </div>
+
+      <div class="ed-piece">
+        <div class="ed-piece__img">
+          <img src="work/Print and ads/scottish-election-banner.png" alt="Your Guide to the Scottish Election — National web banner" loading="lazy" />
+        </div>
+        <div class="ed-piece__info">
+          <div class="ed-piece__pub">The National · Digital · Web banner 1920×620px</div>
+          <div class="ed-piece__title">Your Guide to the Scottish Election</div>
+          <div class="ed-piece__desc">Large-format digital leaderboard banner for The National's Scottish election editorial guide. Designed to convert at high speed in a news context — clear hierarchy, strong brand recognition, single call to action.</div>
+        </div>
+      </div>
+
+      <div class="ed-piece">
+        <div class="ed-piece__img">
+          <img src="work/Print and ads/steakhouse-comp.png" alt="Steakhouse competition — Impartial Reporter half page" loading="lazy" />
+        </div>
+        <div class="ed-piece__info">
+          <div class="ed-piece__pub">Impartial Reporter · Print · Half page</div>
+          <div class="ed-piece__title">Steakhouse Competition</div>
+          <div class="ed-piece__desc">Half-page competition advertisement for a local steakhouse placed in the Impartial Reporter. Reader-focused layout balancing enticing food photography with a clear competition mechanic and call to action.</div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="cm-container">
+      <div class="cm-flow">
+
+        <!-- Digital display -->
+        <div class="cm-text cm-read reveal">
+          <p class="cm-text__label">Digital display &amp; competitions</p>
+          <p class="t-body">Online display banners, reader competitions and token-collect promotions built for high engagement across Newsquest Scotland's digital portfolio — from leaderboards and MPUs to full editorial promotions run across multiple titles simultaneously.</p>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Digital display pieces — Glasgow Times -->
+    <div class="ed-grid reveal">
+
+      <div class="ed-piece">
+        <div class="ed-piece__img">
+          <img src="work/GT/NinjaComp_GT_OnlineDisplay_LTmockup-copy.png" alt="Glasgow Times — Ninja Air Fryer competition display ad" loading="lazy" />
+        </div>
+        <div class="ed-piece__info">
+          <div class="ed-piece__pub">Glasgow Times · Digital display</div>
+          <div class="ed-piece__title">Win a Ninja Air Fryer</div>
+          <div class="ed-piece__desc">Online display banner promoting a reader competition to win a Ninja Double Stack Air Fryer. High-impact product photography with urgency-led copy driving paper sales.</div>
+        </div>
+      </div>
+
+      <div class="ed-piece">
+        <div class="ed-piece__img">
+          <img src="work/Print and ads/Ninja_CompForm_GT_LTmockup_OnlineDisplay_ATGD.png" alt="Glasgow Times — Ninja competition entry form" loading="lazy" />
+        </div>
+        <div class="ed-piece__info">
+          <div class="ed-piece__pub">Glasgow Times · Digital display</div>
+          <div class="ed-piece__title">Token Collect — Entry Form</div>
+          <div class="ed-piece__desc">Competition entry form display creative for the Glasgow Times token-collect mechanic. Full editorial layout including terms, token slots and product display, adapted for digital environments.</div>
+        </div>
+      </div>
+
+      <div class="ed-piece">
+        <div class="ed-piece__img">
+          <img src="work/GT/TheWeeRedBook_GT_OnlineDisplay_LTmockup-copy.png" alt="Wee Red Book — Glasgow Times digital display" loading="lazy" />
+        </div>
+        <div class="ed-piece__info">
+          <div class="ed-piece__pub">Glasgow Times · Digital display</div>
+          <div class="ed-piece__title">The Wee Red Book 2025–26</div>
+          <div class="ed-piece__desc">Digital display for the Glasgow Times annual football almanac — The Wee Red Book, in association with JR Group. Dark editorial tone with product-led creative driving retail awareness.</div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="cm-container">
+      <div class="cm-flow">
+
+        <!-- Subscription campaigns -->
+        <div class="cm-text cm-read reveal">
+          <p class="cm-text__label">Subscription campaigns</p>
+          <p class="t-body">Email and social creative for subscription drives across Newsquest Scotland's titles. Each campaign adapted the core brand identity to a consistent promotional template — bold, clear and built to convert — while keeping each title's distinct character.</p>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Subscription email squares -->
+    <div class="ed-subs reveal">
+      <div class="ed-sub">
+        <div class="ed-sub__img">
+          <img src="work/Print and ads/TheHerald_Subscription Email_1080x1080px.jpg" alt="The Herald subscription campaign" loading="lazy" />
+        </div>
+        <div class="ed-sub__info">
+          <div class="ed-sub__pub">The Herald</div>
+          <div class="ed-sub__title">Subscription email — 1080×1080px</div>
+        </div>
+      </div>
+      <div class="ed-sub">
+        <div class="ed-sub__img">
+          <img src="work/Print and ads/TheNational_Subscription Email_1080x1080px.jpg" alt="The National subscription campaign" loading="lazy" />
+        </div>
+        <div class="ed-sub__info">
+          <div class="ed-sub__pub">The National</div>
+          <div class="ed-sub__title">Subscription email — 1080×1080px</div>
+        </div>
+      </div>
+      <div class="ed-sub">
+        <div class="ed-sub__img">
+          <img src="work/Print and ads/TheScottishFarmer_Subscription Email_1080x1080px.jpg" alt="The Scottish Farmer subscription campaign" loading="lazy" />
+        </div>
+        <div class="ed-sub__info">
+          <div class="ed-sub__pub">The Scottish Farmer</div>
+          <div class="ed-sub__title">Subscription email — 1080×1080px</div>
+        </div>
+      </div>
+      <div class="ed-sub">
+        <div class="ed-sub__img">
+          <img src="work/Print and ads/ScotlandRugbyNews_Subscription Email_1080x1080px.jpg" alt="Scotland Rugby News subscription campaign" loading="lazy" />
+        </div>
+        <div class="ed-sub__info">
+          <div class="ed-sub__pub">Scotland Rugby News</div>
+          <div class="ed-sub__title">Subscription email — 1080×1080px</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cm-container">
+      <div class="cm-flow">
+
+        <!-- CTA -->
+        <div class="cm-cta reveal">
+          <p class="t-body">Let's talk about your next<br />amazing project</p>
+          <a class="btn-corners" href="mailto:altodrs@icloud.com"><span class="roll" data-roll>Get in touch</span></a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ MORE PROJECTS ══ -->
+  <section class="section section--surface more" aria-labelledby="more-title">
+    <div class="head-line">
+      <span class="head-line__num">02</span>
+      <span class="head-line__rule"></span>
+      <span class="head-line__name">/see more</span>
+    </div>
+    <div class="title-row more__header">
+      <span class="dots reveal" aria-hidden="true"><i></i><i></i></span>
+      <h2 class="principles__title" id="more-title" data-split>more projects</h2>
+    </div>
+    <div class="more__list">
+      <a class="work-card work-card--tiny reveal" href="project-01.html">
+        <div class="work-card__media"><img src="work/tsf-web/station-billboard.jpg" alt="Ardbeg × Scottish Farmer" loading="lazy" width="1800" height="1260" /></div>
+        <div class="work-card__details">
+          <h4 class="t-nav">Ardbeg × Scottish Farmer</h4>
+          <p class="t-small">TSF / 2024</p>
+        </div>
+      </a>
+      <a class="work-card work-card--tiny reveal" href="project-stepfwd.html" style="--delay:.1s">
+        <div class="work-card__media" style="background:#2B6340; display:flex; align-items:center; justify-content:center; padding:40px;">
+          <img src="work/stepfwd/logo-wht.png" alt="Stepfwd" loading="lazy" style="max-height:60px; object-fit:contain;" />
+        </div>
+        <div class="work-card__details">
+          <h4 class="t-nav">Stepfwd — Brand &amp; App</h4>
+          <p class="t-small">Branding · UX / UI</p>
+        </div>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ══ FOOTER ══ -->
+<footer class="footer" id="contact">
+  <div class="footer__contacts">
+    <div class="footer__top">
+      <a class="footer__logo" href="index.html#hero" aria-label="Alan Todd — back to top"><img src="work/atgd_logo.png" alt="ATGD" width="240" height="240" loading="lazy" /></a>
+    </div>
+    <div class="footer__cta">
+      <div class="footer__cta-text reveal">
+        <p class="t-small footer__status"><i class="footer__live" aria-hidden="true"></i>I'm available for new projects</p>
+        <h3 class="pr__title">Let's work<br />together</h3>
+      </div>
+      <a class="btn-corners btn-corners--light reveal" style="--delay:.1s" href="mailto:altodrs@icloud.com"><span class="roll" data-roll>Get in touch</span></a>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <p class="footer__giant" aria-hidden="true">Get in touch</p>
+    <div class="footer__legal">
+      <p class="t-small">© 2026 Alan Todd Design — All rights reserved</p>
+      <p class="t-small">Ayrshire, Scotland</p>
+    </div>
+  </div>
+</footer>
+
+<script src="atgd.js?v=20261120a" defer></script>
+</body>
+</html>
