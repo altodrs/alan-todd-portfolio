@@ -1678,3 +1678,8 @@ a:hover > .media > video,
   .cm-split--rev > .cm-shot:nth-child(1) { width: 70%; justify-self: start; aspect-ratio: 4 / 5; }
   .cm-split--rev > .cm-shot:nth-child(2) { width: 100%; justify-self: stretch; aspect-ratio: 4 / 3; }
 }
+
+/* show tall device mockups uncropped */
+.cm-shot.cm-shot--whole { background: #fff; }
+.cm-shot.cm-shot--whole > img { object-fit: contain; padding: 16px; }
+.cm-shot.cm-shot--whole:hover > img { transform: none; }

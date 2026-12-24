@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Inter:wght@500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="atgd.css?v=20261224a" />
+  <link rel="stylesheet" href="atgd.css?v=20261224b" />
   <style>
     /* ═══ Piece grid ═══ */
     .ed-grid {
@@ -156,6 +156,15 @@
       color: rgba(255,255,255,.55); text-transform: uppercase;
       white-space: nowrap; pointer-events: none;
     }
+  
+    .gal{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-end;gap:32px 20px;padding:24px var(--gutter,20px) 56px}
+    .gal figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:10px;max-width:100%}
+    .gal img{display:block;height:360px;width:auto;max-width:100%;object-fit:contain;cursor:zoom-in;box-shadow:0 4px 24px rgba(0,0,0,.1)}
+    .gal figcaption{font-family:var(--font);font-size:12px;color:var(--muted);text-align:center}
+    .gal--tall img{height:420px;width:280px;object-fit:cover;object-position:top}
+    .lb.is-tall{overflow:auto;align-items:flex-start}
+    .lb.is-tall .lb__img{width:min(900px,100%);max-height:none;margin:auto}
+    .lb.is-tall .lb__caption{display:none}
   </style>
 </head>
 <body class="page-project">
@@ -233,6 +242,41 @@
         </div>
 
       </div>
+    </div>
+
+    <!-- Editorial work -->
+    <div class="cm-container"><div class="cm-flow"><div class="cm-text cm-read reveal">
+      <p class="cm-text__label">Editorial work · Forestry Journal</p>
+      <p class="t-body">Cover, editor's letter, news pages and biomass feature spreads.</p>
+    </div></div></div>
+    <div class="gal ">
+      <figure><img src="work/editorial/cover-fj.jpg" alt="Cover" loading="lazy" /><figcaption>Cover</figcaption></figure>
+      <figure><img src="work/editorial/editor-letter-fj.jpg" alt="Editor's letter" loading="lazy" /><figcaption>Editor's letter</figcaption></figure>
+      <figure><img src="work/editorial/news-pages-fj.jpg" alt="News pages" loading="lazy" /><figcaption>News pages</figcaption></figure>
+      <figure><img src="work/editorial/biomass-spread-fj-1.jpg" alt="Biomass production, spread" loading="lazy" /><figcaption>Biomass production, spread</figcaption></figure>
+      <figure><img src="work/editorial/biomass-spread-fj-2.jpg" alt="Biomass production, continued" loading="lazy" /><figcaption>Biomass production, continued</figcaption></figure>
+      <figure><img src="work/editorial/biomass-spread-2-fj-1.jpg" alt="The Allroad to Damascus, spread" loading="lazy" /><figcaption>The Allroad to Damascus, spread</figcaption></figure>
+      <figure><img src="work/editorial/biomass-spread-2-fj-2.jpg" alt="The Allroad to Damascus, continued" loading="lazy" /><figcaption>The Allroad to Damascus, continued</figcaption></figure>
+    </div>
+    <div class="cm-container"><div class="cm-flow"><div class="cm-text cm-read reveal">
+      <p class="cm-text__label">Editorial work · The Scottish Farmer</p>
+      <p class="t-body">Front cover, news, show results and classified pages.</p>
+    </div></div></div>
+    <div class="gal ">
+      <figure><img src="work/editorial/cover-tsf.jpg" alt="Cover" loading="lazy" /><figcaption>Cover</figcaption></figure>
+      <figure><img src="work/editorial/news-p3-tsf.jpg" alt="News, page 3" loading="lazy" /><figcaption>News, page 3</figcaption></figure>
+      <figure><img src="work/editorial/livescot-spread-tsf.jpg" alt="LiveScot spread" loading="lazy" /><figcaption>LiveScot spread</figcaption></figure>
+      <figure><img src="work/editorial/classified-intro-tsf.jpg" alt="Classified opening page" loading="lazy" /><figcaption>Classified opening page</figcaption></figure>
+      <figure><img src="work/editorial/classified-1-tsf.jpg" alt="Classified page" loading="lazy" /><figcaption>Classified page</figcaption></figure>
+      <figure><img src="work/editorial/classified-2-tsf.jpg" alt="Auction sales page" loading="lazy" /><figcaption>Auction sales page</figcaption></figure>
+    </div>
+    <div class="cm-container"><div class="cm-flow"><div class="cm-text cm-read reveal">
+      <p class="cm-text__label">Presentations</p>
+      <p class="t-body">Brand presentations for Country Lifestyle magazine and Glasgow Times. Click to read in full.</p>
+    </div></div></div>
+    <div class="gal gal--tall">
+      <figure><img src="work/editorial/branding-presentation-for-country-lifestyle-magazine.jpg" alt="Country Lifestyle Magazine" loading="lazy" /><figcaption>Country Lifestyle Magazine</figcaption></figure>
+      <figure><img src="work/editorial/glasgow-times-presentation-marketing.jpg" alt="Glasgow Times marketing" loading="lazy" /><figcaption>Glasgow Times marketing</figcaption></figure>
     </div>
 
     <div class="cm-container">
@@ -477,6 +521,7 @@
 
     function open(src, alt){
       lbImg.src = src;
+      lb.scrollTop = 0;
       lbImg.alt = alt;
       lbCap.textContent = alt;
       lb.classList.add('is-open');
@@ -489,8 +534,9 @@
     }
 
     /* click any image inside .ed-piece__img or .ed-sub__img */
-    document.querySelectorAll('.ed-piece__img img, .ed-sub__img img').forEach(function(img){
+    document.querySelectorAll('.ed-piece__img img, .ed-sub__img img, .gal img').forEach(function(img){
       img.addEventListener('click', function(){
+        lb.classList.toggle('is-tall', img.naturalHeight > img.naturalWidth * 2);
         open(img.src, img.alt);
       });
     });
