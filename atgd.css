@@ -994,8 +994,7 @@ a:hover > .media > video,
   display: flex;
   justify-content: space-between;
   gap: 10px;
-  min-height: 299px;
-  padding-top: 20px;
+  padding: 20px 0 40px;
   border-bottom: 1px solid var(--line);
 }
 .service__text {

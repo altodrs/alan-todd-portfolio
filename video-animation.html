@@ -9,7 +9,16 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Inter:wght@500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="atgd.css?v=20261201a" />
+  <link rel="stylesheet" href="atgd.css?v=20261224a" />
+  <style>
+    .gal{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-end;gap:32px 20px;padding:24px var(--gutter,20px) 56px}
+    .gal figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:10px;max-width:100%}
+    .gal img,.gal video{display:block;max-width:100%;height:auto;box-shadow:0 4px 24px rgba(0,0,0,.1)}
+    .gal--print img{height:380px;width:auto;object-fit:contain;cursor:zoom-in}
+    .gal--video video{height:420px;width:auto}
+    .gal--wide video{width:min(900px,100%);height:auto}
+    .gal figcaption{font-family:var(--font);font-size:12px;color:var(--muted);text-align:center}
+  </style>
 </head>
 <body class="page-project">
 
@@ -75,6 +84,68 @@
           <p class="t-body reveal">Over two decades I've grown from traditional print layout into video, motion and animation. This reel pulls together motion graphics and short-form video made for Newsquest Scotland publications — built to work on screen and social as hard as the print and out-of-home campaigns they sit alongside.</p>
         </div>
 
+      </div>
+    </div>
+
+    <div class="cm-container"><div class="cm-flow"><div class="cm-text cm-read reveal">
+      <p class="cm-text__label">Forestry Journal</p>
+      <p class="t-body">Promo films, the 30th anniversary piece and an end card.</p>
+    </div></div></div>
+    <div class="gal gal--video gal--wide">
+      <figure><video src="work/video/web/fj-30th.mp4" poster="work/video/web/fj-30th.jpg" controls playsinline preload="none" aria-label="30th anniversary"></video><figcaption>30th anniversary</figcaption></figure>
+      <figure><video src="work/video/web/fj-promo.mp4" poster="work/video/web/fj-promo.jpg" controls playsinline preload="none" aria-label="Promo"></video><figcaption>Promo</figcaption></figure>
+      <figure><video src="work/video/web/fj-endcard.mp4" poster="work/video/web/fj-endcard.jpg" controls playsinline preload="none" aria-label="End card"></video><figcaption>End card</figcaption></figure>
+    </div>
+    <div class="cm-container"><div class="cm-flow"><div class="cm-text cm-read reveal">
+      <p class="cm-text__label">Magazine promos</p>
+      <p class="t-body">Seasonal promos in landscape and vertical formats.</p>
+    </div></div></div>
+    <div class="gal gal--video ">
+      <figure><video src="work/video/web/gardener-autumn.mp4" poster="work/video/web/gardener-autumn.jpg" controls playsinline preload="none" aria-label="Autumn"></video><figcaption>Autumn</figcaption></figure>
+      <figure><video src="work/video/web/gardener-spring-b.mp4" poster="work/video/web/gardener-spring-b.jpg" controls playsinline preload="none" aria-label="Spring, vertical"></video><figcaption>Spring, vertical</figcaption></figure>
+      <figure><video src="work/video/web/gardener-winter.mp4" poster="work/video/web/gardener-winter.jpg" controls playsinline preload="none" aria-label="Winter"></video><figcaption>Winter</figcaption></figure>
+    </div>
+    <div class="gal gal--video gal--wide">
+      <figure><video src="work/video/web/gardener-spring-a.mp4" poster="work/video/web/gardener-spring-a.jpg" controls playsinline preload="none" aria-label="Spring, landscape"></video><figcaption>Spring, landscape</figcaption></figure>
+      <figure><video src="work/video/web/swc-winter.mp4" poster="work/video/web/swc-winter.jpg" controls playsinline preload="none" aria-label="Scottish Walks &amp; Cycling, Winter"></video><figcaption>Scottish Walks &amp; Cycling, Winter</figcaption></figure>
+    </div>
+    <div class="cm-container"><div class="cm-flow"><div class="cm-text cm-read reveal">
+      <p class="cm-text__label">Ramsforge · own project</p>
+      <p class="t-body">Short vertical ads for my UK RAMS generator.</p>
+    </div></div></div>
+    <div class="gal gal--video ">
+      <figure><video src="work/video/web/ramsforge-what.mp4" poster="work/video/web/ramsforge-what.jpg" controls playsinline preload="none" aria-label="What is it?"></video><figcaption>What is it?</figcaption></figure>
+      <figure><video src="work/video/web/ramsforge-direct.mp4" poster="work/video/web/ramsforge-direct.jpg" controls playsinline preload="none" aria-label="Direct and no-nonsense"></video><figcaption>Direct and no-nonsense</figcaption></figure>
+    </div>
+    <div class="cm-container"><div class="cm-flow"><div class="cm-text cm-read reveal">
+      <p class="cm-text__label">Animated advertising</p>
+      <p class="t-body">Social, display and stadium creative.</p>
+    </div></div></div>
+    <div class="gal gal--video ">
+      <figure><video src="work/video/web/hibs-tiktok.mp4" poster="work/video/web/hibs-tiktok.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Hibs Observer, TikTok"></video><figcaption>Hibs Observer, TikTok</figcaption></figure>
+      <figure><video src="work/video/web/hoggs-mpu.mp4" poster="work/video/web/hoggs-mpu.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Scottish Farmer, double MPU"></video><figcaption>Scottish Farmer, double MPU</figcaption></figure>
+    </div>
+    <div class="gal gal--video gal--wide">
+      <figure><video src="work/video/web/hibs-centreline.mp4" poster="work/video/web/hibs-centreline.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Hibs Observer, stadium centre line"></video><figcaption>Hibs Observer, stadium centre line</figcaption></figure>
+      <figure><video src="work/video/web/hearts-banner.mp4" poster="work/video/web/hearts-banner.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Hearts Standard, banner"></video><figcaption>Hearts Standard, banner</figcaption></figure>
+    </div>
+    <div class="cm-container"><div class="cm-flow"><div class="cm-text cm-read reveal">
+      <p class="cm-text__label">Line of Duty event</p>
+      <p class="t-body">Animated web banners for a subscriber-only online event.</p>
+    </div></div></div>
+    <div class="gal">
+      <figure><img src="work/video/web/lod-billboard.gif" alt="Line of Duty Billboard" loading="lazy" /><figcaption>Billboard</figcaption></figure>
+      <figure><img src="work/video/web/lod-complete-skin.gif" alt="Line of Duty Page skin" loading="lazy" /><figcaption>Page skin</figcaption></figure>
+      <figure><img src="work/video/web/lod-doublempu.gif" alt="Line of Duty Double MPU" loading="lazy" /><figcaption>Double MPU</figcaption></figure>
+      <figure><img src="work/video/web/lod-mpu.gif" alt="Line of Duty MPU" loading="lazy" /><figcaption>MPU</figcaption></figure>
+      <figure><img src="work/video/web/lod-leaderboard.gif" alt="Line of Duty Leaderboard" loading="lazy" /><figcaption>Leaderboard</figcaption></figure>
+      <figure><img src="work/video/web/lod-high-vis.gif" alt="Line of Duty High-vis" loading="lazy" /><figcaption>High-vis</figcaption></figure>
+      <figure><img src="work/video/web/lod-mobile-leaderboard.gif" alt="Line of Duty Mobile leaderboard" loading="lazy" /><figcaption>Mobile leaderboard</figcaption></figure>
+    </div>
+
+    <div class="cm-container">
+      <div class="cm-flow">
+
         <div class="cm-cta reveal">
           <p class="t-body">Let's talk about your next<br />amazing project</p>
           <a class="btn-corners" href="mailto:altodrs@icloud.com"><span class="roll" data-roll>Get in touch</span></a>
@@ -96,25 +167,18 @@
       <h2 class="principles__title" id="more-title" data-split>more projects</h2>
     </div>
     <div class="more__list">
-      <a class="work-card work-card--tiny reveal" href="project-02.html">
-        <div class="work-card__media"><img src="work/featured/herald-25for25.jpg" alt="The Herald 25 for £25 campaign billboard" loading="lazy" width="1800" height="1260" /></div>
+      <a class="work-card work-card--tiny reveal" href="branding.html">
+        <div class="work-card__media"><img src="work/tmra-web/thumb-iconmark.jpg" alt="The Music Room" loading="lazy" /></div>
         <div class="work-card__details">
-          <h4 class="t-nav">25 for 25</h4>
-          <p class="t-small">Herald / 2025</p>
+          <h4 class="t-nav">The Music Room</h4>
+          <p class="t-small">Brand identity</p>
         </div>
       </a>
-      <a class="work-card work-card--tiny reveal" href="project-03.html" style="--delay:.1s">
-        <div class="work-card__media"><img src="work/featured/glasgow-times-150.jpg" alt="Glasgow Times 150th anniversary taxi livery" loading="lazy" width="1200" height="630" /></div>
+      <a class="work-card work-card--tiny reveal" href="project-stepfwd.html" style="--delay:.1s">
+        <div class="work-card__media"><img src="work/stepfwd/cover.jpg" alt="Stepfwd" loading="lazy" /></div>
         <div class="work-card__details">
-          <h4 class="t-nav">150 Years</h4>
-          <p class="t-small">Glasgow Times</p>
-        </div>
-      </a>
-      <a class="work-card work-card--tiny reveal" href="project-01.html" style="--delay:.2s">
-        <div class="work-card__media"><img src="work/featured/ardbeg-scottish-farmer.jpg" alt="Ardbeg × Scottish Farmer billboard" loading="lazy" width="1500" height="1050" /></div>
-        <div class="work-card__details">
-          <h4 class="t-nav">Ardbeg × Scottish Farmer</h4>
-          <p class="t-small">Scottish Farmer</p>
+          <h4 class="t-nav">Stepfwd</h4>
+          <p class="t-small">Branding · UX / UI</p>
         </div>
       </a>
     </div>
