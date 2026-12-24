@@ -1683,3 +1683,16 @@ a:hover > .media > video,
 .cm-shot.cm-shot--whole { background: #fff; }
 .cm-shot.cm-shot--whole > img { object-fit: contain; padding: 16px; }
 .cm-shot.cm-shot--whole:hover > img { transform: none; }
+
+/* show every piece of work whole */
+.cm-shot, .cm-split > .cm-shot:nth-child(n) { aspect-ratio: auto !important; width: auto; justify-self: auto; background: transparent; }
+.cm-shot > img, .cm-shot.cm-shot--whole > img { height: auto; object-fit: contain; padding: 0; }
+.cm-shot.cm-shot--whole { background: transparent; }
+.cm-shot:hover > img { transform: none; }
+.cm-split { display: flex; align-items: flex-start; height: auto; }
+.cm-split > .cm-shot { flex: var(--r, 1) 1 0; min-width: 0; }
+.cm-split > .cm-shot--whole { max-width: 320px; }
+@media (max-width: 479.98px) { .cm-split { flex-direction: column; align-items: center; } .cm-split > .cm-shot { flex: none; width: 100%; } }
+.cm-duo, .cm-trio { align-items: center; }
+.work-card__media { background: var(--line); }
+.work-card__media > img { object-fit: contain !important; }

@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Line of Duty Event — Alan Todd</title>
+  <meta name="description" content="Line of Duty subscriber event: print and digital artwork across Newsquest Scotland titles." />
+  <link rel="icon" href="work/atgd_favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Inter:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="atgd.css?v=20261224c" />
+  <style>
+    /* ═══ Lightbox ═══ */
+    
+
+    .lb {
+      display: none;
+      position: fixed; inset: 0; z-index: 9000;
+      background: rgba(10,10,10,.92);
+      align-items: center; justify-content: center;
+      padding: 24px;
+    }
+    .lb.is-open { display: flex; }
+    .lb__img {
+      max-width: 100%; max-height: 100%;
+      object-fit: contain;
+      border-radius: 4px;
+      box-shadow: 0 24px 80px rgba(0,0,0,.6);
+      user-select: none;
+    }
+    .lb__close {
+      position: fixed; top: 20px; right: 24px;
+      background: none; border: none; cursor: pointer;
+      color: #fff; font-size: 32px; line-height: 1;
+      opacity: .7; transition: opacity .15s;
+    }
+    .lb__close:hover { opacity: 1; }
+    .lb__caption {
+      position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%);
+      font-family: var(--font); font-size: 12px; letter-spacing: .04em;
+      color: rgba(255,255,255,.55); text-transform: uppercase;
+      white-space: nowrap; pointer-events: none;
+    }
+      .gal img{height:360px;width:auto;object-fit:contain}
+    .gal img[src$=".gif"]{height:auto;max-height:360px}
+    .gal img{cursor:zoom-in}
+  </style>
+  <style>
+    .gal{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-end;gap:32px 20px;padding:24px var(--gutter,20px) 56px}
+    .gal figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:10px;max-width:100%}
+    .gal img,.gal video{display:block;max-width:100%;height:auto;box-shadow:0 4px 24px rgba(0,0,0,.1)}
+    .gal--print img{height:380px;width:auto;object-fit:contain;cursor:zoom-in}
+    .gal--video video{height:420px;width:auto}
+    .gal--wide video{width:min(900px,100%);height:auto}
+    .gal figcaption{font-family:var(--font);font-size:12px;color:var(--muted);text-align:center}
+  </style>
+  <style>.gal figure img{height:360px;width:auto;object-fit:contain} .gal figure img[src$=".gif"]{height:auto;max-height:360px}</style>
+</head>
+<body class="page-project">
+
+<!-- ══ TOP BAR ══ -->
+<header class="site-nav site-nav--light">
+  <div class="site-nav__id">
+    <a class="site-nav__logo" href="index.html" aria-label="Alan Todd — home"><img src="work/atgd_logo.png" alt="ATGD — Alan Todd" width="240" height="240" /></a>
+    <a class="t-nav site-nav__email link-line" href="mailto:altodrs@icloud.com">altodrs@icloud.com</a>
+  </div>
+  <div class="site-nav__end">
+    <button class="burger" type="button" data-menu-toggle aria-controls="menu" aria-expanded="false" aria-label="Open menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- ══ MENU OVERLAY ══ -->
+<nav class="menu" id="menu" aria-label="Main">
+  <div class="menu__head">
+    <h2 class="menu__title t-display" style="--d:2">Online<br />Portfolio</h2>
+  </div>
+  <div class="menu__side">
+    <ul class="menu__links">
+      <li style="--d:1"><a class="menu__link" href="about.html"><span class="roll" data-roll>About me</span></a></li>
+      <li style="--d:2"><a class="menu__link" href="index.html#work"><span class="roll" data-roll>Portfolio</span></a></li>
+      <li style="--d:3"><a class="menu__link" href="index.html#services"><span class="roll" data-roll>Services</span></a></li>
+      <li style="--d:4"><a class="menu__link" href="index.html#contact"><span class="roll" data-roll>Contact</span></a></li>
+    </ul>
+    <a class="btn-corners btn-corners--light" style="--d:5" href="mailto:altodrs@icloud.com"><span class="roll" data-roll>Get in touch</span></a>
+  </div>
+</nav>
+
+<main id="main">
+  <section class="section cm" aria-labelledby="project-title">
+    <div class="cm-container">
+      <div class="head-line"><span class="head-line__num">01</span><span class="head-line__rule"></span><span class="head-line__name">/portfolio</span></div>
+      <header class="cm-head">
+        <h1 class="cm-title" id="project-title" data-split>Line of Duty<br />Event</h1>
+        <dl class="cm-meta reveal">
+          <div><dt>Client</dt><dd>Newsquest Scotland</dd></div>
+          <div><dt>Year</dt><dd>2022</dd></div>
+          <div><dt>My role</dt><dd>Design · Artworking<br />Print files · Suppliers</dd></div>
+          <div><dt>Software</dt><dd>Adobe InDesign</dd></div>
+        </dl>
+      </header>
+    </div>
+    <div class="cm-container"><div class="cm-flow"><div class="cm-text cm-read reveal">
+      <p class="cm-text__label">One design, fourteen files</p>
+      <p class="t-body">I designed the campaign for a subscriber-only online event with the Line of Duty cast, then artworked it for print and web across several titles and dealt with suppliers.</p>
+    </div></div></div>
+    <div class="cm-container"><div class="cm-flow"><div class="cm-text cm-read reveal">
+      <p class="cm-text__label">Print · 7 files, 4 sizes</p>
+      <p class="t-body">Supplied as PDF/X-4.</p>
+      <p class="t-body">Tabloid half page 259 × 160 mm · Tabloid full page 259 × 320 mm · Broadsheet half page 317 × 270 mm · Broadsheet full page 317 × 540 mm</p>
+    </div></div></div>
+    <div class="gal ">
+      <figure><img src="work/lod/herald-broadsheet-fp.jpg" alt="The Herald, broadsheet full page" loading="lazy" /><figcaption>The Herald, broadsheet full page</figcaption></figure>
+      <figure><img src="work/lod/greenock-broadsheet-fp.jpg" alt="Greenock Telegraph, broadsheet full page" loading="lazy" /><figcaption>Greenock Telegraph, broadsheet full page</figcaption></figure>
+      <figure><img src="work/lod/greenock-tabloid-fp.jpg" alt="Greenock Telegraph, tabloid full page" loading="lazy" /><figcaption>Greenock Telegraph, tabloid full page</figcaption></figure>
+      <figure><img src="work/lod/herald-broadsheet-hp.jpg" alt="The Herald, broadsheet half page" loading="lazy" /><figcaption>The Herald, broadsheet half page</figcaption></figure>
+      <figure><img src="work/lod/glasgowtimes-tabloid-hp.jpg" alt="Glasgow Times, tabloid half page" loading="lazy" /><figcaption>Glasgow Times, tabloid half page</figcaption></figure>
+      <figure><img src="work/lod/national-tabloid-hp.jpg" alt="The National, tabloid half page" loading="lazy" /><figcaption>The National, tabloid half page</figcaption></figure>
+      <figure><img src="work/lod/greenock-tabloid-hp.jpg" alt="Greenock Telegraph, tabloid half page" loading="lazy" /><figcaption>Greenock Telegraph, tabloid half page</figcaption></figure>
+    </div>
+    <div class="cm-container"><div class="cm-flow"><div class="cm-text cm-read reveal">
+      <p class="cm-text__label">Web · 7 animated sizes</p>
+      <p class="t-body">The same design rebuilt for each banner shape, from a full page skin down to a mobile strip.</p>
+    </div></div></div>
+    <div class="gal">
+      <figure><img src="work/video/web/lod-billboard.gif" alt="Billboard 970 × 250" loading="lazy" /><figcaption>Billboard 970 × 250</figcaption></figure>
+      <figure><img src="work/video/web/lod-leaderboard.gif" alt="Leaderboard 728 × 90" loading="lazy" /><figcaption>Leaderboard 728 × 90</figcaption></figure>
+      <figure><img src="work/video/web/lod-doublempu.gif" alt="Double MPU 300 × 600" loading="lazy" /><figcaption>Double MPU 300 × 600</figcaption></figure>
+      <figure><img src="work/video/web/lod-mpu.gif" alt="MPU 300 × 250" loading="lazy" /><figcaption>MPU 300 × 250</figcaption></figure>
+      <figure><img src="work/video/web/lod-high-vis.gif" alt="High-vis 280 × 130" loading="lazy" /><figcaption>High-vis 280 × 130</figcaption></figure>
+      <figure><img src="work/video/web/lod-mobile-leaderboard.gif" alt="Mobile 320 × 50" loading="lazy" /><figcaption>Mobile 320 × 50</figcaption></figure>
+      <figure><img src="work/video/web/lod-complete-skin.gif" alt="Page skin 1280 × 1000" loading="lazy" /><figcaption>Page skin 1280 × 1000</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- ══ MORE PROJECTS ══ -->
+  <section class="section section--surface more" aria-labelledby="more-title">
+    <div class="head-line">
+      <span class="head-line__num">02</span>
+      <span class="head-line__rule"></span>
+      <span class="head-line__name">/see more</span>
+    </div>
+    <div class="title-row more__header">
+      <span class="dots reveal" aria-hidden="true"><i></i><i></i></span>
+      <h2 class="principles__title" id="more-title" data-split>more projects</h2>
+    </div>
+    <div class="more__list">
+      <a class="work-card work-card--tiny reveal" href="video-animation.html">
+        <div class="work-card__media"><img src="work/video/motion-reel.jpg" alt="Video &amp; Animation" loading="lazy" /></div>
+        <div class="work-card__details">
+          <h4 class="t-nav">Video &amp; Animation</h4>
+          <p class="t-small">Motion</p>
+        </div>
+      </a>
+      <a class="work-card work-card--tiny reveal" href="branding.html" style="--delay:.1s">
+        <div class="work-card__media"><img src="work/tmra-web/thumb-iconmark.jpg" alt="The Music Room" loading="lazy" /></div>
+        <div class="work-card__details">
+          <h4 class="t-nav">The Music Room</h4>
+          <p class="t-small">Brand identity</p>
+        </div>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ══ FOOTER ══ -->
+<footer class="footer" id="contact">
+  <div class="footer__contacts">
+    <div class="footer__top">
+      <a class="footer__logo" href="index.html#hero" aria-label="Alan Todd — back to top"><img src="work/atgd_logo.png" alt="ATGD" width="240" height="240" loading="lazy" /></a>
+    </div>
+    <div class="footer__cta">
+      <div class="footer__cta-text reveal">
+        <p class="t-small footer__status"><i class="footer__live" aria-hidden="true"></i>I'm available for new projects</p>
+        <h3 class="pr__title">Let's work<br />together</h3>
+      </div>
+      <a class="btn-corners btn-corners--light reveal" style="--delay:.1s" href="mailto:altodrs@icloud.com"><span class="roll" data-roll>Get in touch</span></a>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <p class="footer__giant" aria-hidden="true">Get in touch</p>
+    <div class="footer__legal">
+      <p class="t-small">© 2026 Alan Todd Design — All rights reserved</p>
+      <p class="t-small">Ayrshire, Scotland</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ══ LIGHTBOX ══ -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Image viewer">
+  <button class="lb__close" id="lb-close" aria-label="Close">&#x2715;</button>
+  <img class="lb__img" id="lb-img" src="" alt="" />
+  <span class="lb__caption" id="lb-caption"></span>
+</div>
+
+<script src="atgd.js?v=20261120a" defer></script>
+<script>
+  (function(){
+    var lb      = document.getElementById('lb');
+    var lbImg   = document.getElementById('lb-img');
+    var lbCap   = document.getElementById('lb-caption');
+    var lbClose = document.getElementById('lb-close');
+
+    function open(src, alt){
+      lbImg.src = src;
+      lbImg.alt = alt;
+      lbCap.textContent = alt;
+      lb.classList.add('is-open');
+      document.body.style.overflow = 'hidden';
+    }
+    function close(){
+      lb.classList.remove('is-open');
+      document.body.style.overflow = '';
+      lbImg.src = '';
+    }
+
+    /* click any image inside .ed-piece__img or .ed-sub__img */
+    document.querySelectorAll('.gal img').forEach(function(img){
+      img.addEventListener('click', function(){
+        open(img.src, img.alt);
+      });
+    });
+
+    lbClose.addEventListener('click', close);
+    lb.addEventListener('click', function(e){ if(e.target === lb) close(); });
+    document.addEventListener('keydown', function(e){ if(e.key === 'Escape') close(); });
+  })();
+</script>
+</body>
+</html>

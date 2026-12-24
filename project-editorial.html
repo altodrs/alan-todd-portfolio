@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Inter:wght@500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="atgd.css?v=20261224b" />
+  <link rel="stylesheet" href="atgd.css?v=20261224c" />
   <style>
     /* ═══ Piece grid ═══ */
     .ed-grid {
@@ -165,6 +165,10 @@
     .lb.is-tall{overflow:auto;align-items:flex-start}
     .lb.is-tall .lb__img{width:min(900px,100%);max-height:none;margin:auto}
     .lb.is-tall .lb__caption{display:none}
+  
+    .ed-piece__img img, .ed-sub__img img { object-fit: contain; }
+    .ed-piece:hover .ed-piece__img img, .ed-sub:hover .ed-sub__img img { transform: none; }
+    .gal--tall img { width: auto; object-fit: contain; }
   </style>
 </head>
 <body class="page-project">

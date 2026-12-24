@@ -9,7 +9,52 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Inter:wght@500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="atgd.css?v=20261224b" />
+  <link rel="stylesheet" href="atgd.css?v=20261224c" />
+  <style>
+    .gal{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-end;gap:32px 20px;padding:24px var(--gutter,20px) 56px}
+    .gal figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:10px;max-width:100%}
+    .gal img,.gal video{display:block;max-width:100%;height:auto;box-shadow:0 4px 24px rgba(0,0,0,.1)}
+    .gal img{height:380px;width:auto;object-fit:contain;cursor:zoom-in}
+    .gal--video video{height:420px;width:auto}
+    .gal--wide video{width:min(900px,100%);height:auto}
+    .gal figcaption{font-family:var(--font);font-size:12px;color:var(--muted);text-align:center}
+      .gal--strip{flex-direction:column;align-items:center}
+    .gal--strip img{height:auto;width:min(760px,100%)}
+  </style>
+  <style>
+    /* ═══ Lightbox ═══ */
+    
+
+    .lb {
+      display: none;
+      position: fixed; inset: 0; z-index: 9000;
+      background: rgba(10,10,10,.92);
+      align-items: center; justify-content: center;
+      padding: 24px;
+    }
+    .lb.is-open { display: flex; }
+    .lb__img {
+      max-width: 100%; max-height: 100%;
+      object-fit: contain;
+      border-radius: 4px;
+      box-shadow: 0 24px 80px rgba(0,0,0,.6);
+      user-select: none;
+    }
+    .lb__close {
+      position: fixed; top: 20px; right: 24px;
+      background: none; border: none; cursor: pointer;
+      color: #fff; font-size: 32px; line-height: 1;
+      opacity: .7; transition: opacity .15s;
+    }
+    .lb__close:hover { opacity: 1; }
+    .lb__caption {
+      position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%);
+      font-family: var(--font); font-size: 12px; letter-spacing: .04em;
+      color: rgba(255,255,255,.55); text-transform: uppercase;
+      white-space: nowrap; pointer-events: none;
+    }
+  .gal img{cursor:zoom-in}
+  </style>
 </head>
 <body class="page-project">
 
@@ -81,10 +126,10 @@
 
         <!-- 3 · Split 60 / 40 — out-of-home + events -->
         <div class="cm-split">
-          <figure class="cm-shot reveal">
+          <figure style="--r:1.429;" class="cm-shot reveal">
             <img src="work/featured/herald-25for25.jpg" alt="25 for £25 billboard on a city-centre building at dusk" loading="lazy" />
           </figure>
-          <figure class="cm-shot reveal" style="--focus:42% 50%; --delay:.1s">
+          <figure class="cm-shot reveal" style="--r:1.439;--focus:42% 50%; --delay:.1s">
             <img src="work/herald/roll-up.jpg" alt="25 for £25 roll-up banner for events and in-store" loading="lazy" />
           </figure>
         </div>
@@ -98,10 +143,10 @@
 
         <!-- 5 · Split 40 / 60 — street + print -->
         <div class="cm-split cm-split--rev">
-          <figure class="cm-shot reveal" style="--focus:46% 50%">
+          <figure class="cm-shot reveal" style="--r:1.501;--focus:46% 50%">
             <img src="work/herald/street-stand.jpg" alt="25 for £25 poster on a city street stand" loading="lazy" />
           </figure>
-          <figure class="cm-shot reveal" style="--delay:.1s">
+          <figure class="cm-shot reveal" style="--r:1.501;--delay:.1s">
             <img src="work/herald/spread.jpg" alt="25 for £25 double-page spread in The Herald" loading="lazy" />
           </figure>
         </div>
@@ -121,6 +166,29 @@
         </section>
 
         <!-- 8 · CTA -->
+      </div>
+    </div>
+    <div class="cm-container"><div class="cm-flow"><div class="cm-text cm-read reveal">
+      <p class="cm-text__label">Production · vehicle panels</p>
+      <p class="t-body">I designed the artwork, adapted it to each format, prepared the print files and dealt with suppliers.</p>
+      <p class="t-body">Vehicle strips at 610 × 152 mm, supplied as PDF/X-4 from InDesign. Each layout was made with and without a QR code.</p>
+    </div></div></div>
+    <div class="gal gal--strip">
+      <figure><img src="work/her-prod/panel-01.jpg" alt="Outline numerals" loading="lazy" /><figcaption>Outline numerals</figcaption></figure>
+      <figure><img src="work/her-prod/panel-02.jpg" alt="Outline numerals, with QR" loading="lazy" /><figcaption>Outline numerals, with QR</figcaption></figure>
+      <figure><img src="work/her-prod/panel-03.jpg" alt="Crest background" loading="lazy" /><figcaption>Crest background</figcaption></figure>
+      <figure><img src="work/her-prod/panel-04.jpg" alt="Crest background, with QR" loading="lazy" /><figcaption>Crest background, with QR</figcaption></figure>
+      <figure><img src="work/her-prod/panel-05.jpg" alt="Split panel" loading="lazy" /><figcaption>Split panel</figcaption></figure>
+      <figure><img src="work/her-prod/panel-06.jpg" alt="Split panel, with QR" loading="lazy" /><figcaption>Split panel, with QR</figcaption></figure>
+      <figure><img src="work/her-prod/panel-07.jpg" alt="Editor portrait" loading="lazy" /><figcaption>Editor portrait</figcaption></figure>
+      <figure><img src="work/her-prod/panel-08.jpg" alt="Editor portrait, with QR" loading="lazy" /><figcaption>Editor portrait, with QR</figcaption></figure>
+      <figure><img src="work/her-prod/panel-09.jpg" alt="Editor quote" loading="lazy" /><figcaption>Editor quote</figcaption></figure>
+      <figure><img src="work/her-prod/panel-10.jpg" alt="Editor quote, with QR" loading="lazy" /><figcaption>Editor quote, with QR</figcaption></figure>
+      <figure><img src="work/her-prod/panel-11.jpg" alt="Two-tone" loading="lazy" /><figcaption>Two-tone</figcaption></figure>
+      <figure><img src="work/her-prod/panel-12.jpg" alt="Two-tone, with QR" loading="lazy" /><figcaption>Two-tone, with QR</figcaption></figure>
+    </div>
+    <div class="cm-container">
+      <div class="cm-flow">
         <div class="cm-cta reveal">
           <p class="t-body">Let's talk about your next<br />amazing project</p>
           <a class="btn-corners" href="mailto:altodrs@icloud.com"><span class="roll" data-roll>Get in touch</span></a>
@@ -142,11 +210,11 @@
       <h2 class="principles__title" id="more-title" data-split>more projects</h2>
     </div>
     <div class="more__list">
-      <a class="work-card work-card--tiny reveal" href="project-03.html">
-        <div class="work-card__media"><img src="work/featured/glasgow-times-150.jpg" alt="150 Years" loading="lazy" /></div>
+      <a class="work-card work-card--tiny reveal" href="project-lineofduty.html">
+        <div class="work-card__media"><img src="work/lod/herald-broadsheet-hp.jpg" alt="Line of Duty event" loading="lazy" /></div>
         <div class="work-card__details">
-          <h4 class="t-nav">150 Years</h4>
-          <p class="t-small">Glasgow Times</p>
+          <h4 class="t-nav">Line of Duty</h4>
+          <p class="t-small">Print &amp; web artwork</p>
         </div>
       </a>
       <a class="work-card work-card--tiny reveal" href="project-04.html" style="--delay:.1s">
@@ -194,5 +262,44 @@
 </footer>
 
 <script src="atgd.js?v=20261120a" defer></script>
+<!-- ══ LIGHTBOX ══ -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Image viewer">
+  <button class="lb__close" id="lb-close" aria-label="Close">&#x2715;</button>
+  <img class="lb__img" id="lb-img" src="" alt="" />
+  <span class="lb__caption" id="lb-caption"></span>
+</div>
+
+<script>
+  (function(){
+    var lb      = document.getElementById('lb');
+    var lbImg   = document.getElementById('lb-img');
+    var lbCap   = document.getElementById('lb-caption');
+    var lbClose = document.getElementById('lb-close');
+
+    function open(src, alt){
+      lbImg.src = src;
+      lbImg.alt = alt;
+      lbCap.textContent = alt;
+      lb.classList.add('is-open');
+      document.body.style.overflow = 'hidden';
+    }
+    function close(){
+      lb.classList.remove('is-open');
+      document.body.style.overflow = '';
+      lbImg.src = '';
+    }
+
+    /* click any image inside .ed-piece__img or .ed-sub__img */
+    document.querySelectorAll('.gal img').forEach(function(img){
+      img.addEventListener('click', function(){
+        open(img.src, img.alt);
+      });
+    });
+
+    lbClose.addEventListener('click', close);
+    lb.addEventListener('click', function(e){ if(e.target === lb) close(); });
+    document.addEventListener('keydown', function(e){ if(e.key === 'Escape') close(); });
+  })();
+</script>
 </body>
 </html>
