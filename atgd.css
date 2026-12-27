@@ -1696,3 +1696,42 @@ a:hover > .media > video,
 .cm-duo, .cm-trio { align-items: center; }
 .work-card__media { background: var(--line); }
 .work-card__media > img { object-fit: contain !important; }
+
+/* ═══ Boxes hug the artwork ═══ */
+.work-card__media:not([style]){aspect-ratio:auto !important;height:auto !important;min-height:0 !important;background:none !important}
+.work-card__media:not([style])>img,.work-card__media:not([style])>video{position:static !important;width:100% !important;height:auto !important;aspect-ratio:auto}
+.gal figure>img,.gal figure>video{width:auto !important;height:auto !important;max-width:100% !important;max-height:380px}
+.gal--tall figure>img{max-height:560px}
+.gal--strip figure>img{width:min(760px,100%) !important;max-height:none}
+.gal--wide figure>video,.gal--wide figure>img{width:100% !important;max-height:none}
+.ed-piece__img{aspect-ratio:auto !important;height:auto !important;background:none !important}
+.ed-piece__img img{position:static !important;width:100% !important;height:auto !important}
+.work__list .work-card__media:not([style]){width:fit-content;max-width:100%}
+.work__list .work-card__media:not([style])>img{width:auto !important;max-width:100% !important;max-height:600px}
+
+/* ═══ Layout: smaller artwork, tighter rhythm ═══ */
+.cm{--cm-space:56px !important}
+.cm-finale{padding-block:24px !important}
+.more{padding-top:64px !important}
+.cm-flow>.cm-shot,.cm-flow>.cm-split,.cm-flow>.cm-duo,.cm-flow>.cm-trio,.cm-flow>.cm-reel,.cm-flow>.cm-finale,.cm-container>.cm-shot{width:100%;max-width:860px;margin-inline:auto}
+.cm-flow>.cm-shot>img,.cm-container>.cm-shot>img,.cm-finale>.cm-shot>img{width:auto !important;max-width:100% !important;max-height:520px;margin-inline:auto}
+.cm-flow>.cm-shot,.cm-finale>.cm-shot{display:flex;justify-content:center;box-shadow:none}
+.gal figure>img,.gal figure>video{max-height:280px !important}
+.gal--tall figure>img{max-height:420px !important}
+.gal--video figure>video{max-height:380px !important}
+.gal--wide figure>video,.gal--wide figure>img{max-height:none !important;max-width:720px !important}
+.gal--strip figure>img{width:min(600px,100%) !important;max-height:none !important}
+.ed-grid,.ed-pieces,.ed-subs{max-width:900px;margin-inline:auto}
+.work__list{align-items:center}
+.work__list .work-card{width:100%;max-width:720px}
+.work__list .work-card__media:not([style])>img{max-height:420px}
+.work-card--medium{width:min(520px,100%)}
+@media (max-width:809.98px){.cm{--cm-space:40px !important}}
+
+/* ═══ Click to see full size ═══ */
+[data-zoom]{cursor:zoom-in}
+dialog.zoom{width:100vw;height:100vh;max-width:none;max-height:none;margin:0;padding:56px 16px 16px;border:0;background:rgba(16,15,13,.94);overflow:auto}
+dialog.zoom[open]{display:flex}
+dialog.zoom img{margin:auto;max-width:100%;max-height:100%;cursor:zoom-in}
+dialog.zoom.is-full img{max-width:none;max-height:none;cursor:zoom-out}
+dialog.zoom button{position:fixed;top:12px;right:16px;font:500 14px/1 inherit;color:#161512;background:#fff;border:0;border-radius:999px;padding:10px 16px;cursor:pointer}

@@ -167,3 +167,25 @@
   }), { threshold: 0.25 });
   vids.forEach(v => io.observe(v));
 })();
+
+/* Click any artwork to see it full size. Pages with their own viewer keep it for their galleries. */
+(() => {
+  const own = document.getElementById('lb') ? '.gal img, .ed-piece__img img, .ed-sub__img img' : null;
+  const imgs = [...document.querySelectorAll('main img')].filter(i =>
+    !i.closest('a, button') && !(own && i.matches(own)) &&
+    i.closest('.cm-shot, .gal, .ed-piece__img, .ed-sub__img, [class*="sfwd-"], .cm-finale'));
+  if (!imgs.length) return;
+  const d = document.createElement('dialog');
+  d.className = 'zoom';
+  d.innerHTML = '<button type="button">Close</button><img alt="">';
+  document.body.appendChild(d);
+  const big = d.querySelector('img');
+  const open = i => { big.src = i.currentSrc || i.src; big.alt = i.alt; d.classList.remove('is-full'); d.showModal(); };
+  imgs.forEach(i => {
+    i.dataset.zoom = ''; i.tabIndex = 0; i.setAttribute('role', 'button');
+    i.addEventListener('click', () => open(i));
+    i.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(i); } });
+  });
+  big.addEventListener('click', () => d.classList.toggle('is-full'));
+  d.addEventListener('click', e => { if (e.target !== big) d.close(); });
+})();
